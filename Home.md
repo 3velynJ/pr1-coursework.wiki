@@ -1,1 +1,3 @@
-Welcome to the pr1-coursework wiki!
+Welcome to the wiki!
+
+Meeting discussions, diagrams etc. recorded here!
