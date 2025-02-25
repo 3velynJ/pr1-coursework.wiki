@@ -12,6 +12,7 @@
 # Meeting happenings
 - Evelyn created pull request for branch
 - Ethan broke the repository (-10 points)
+- Joanna learnt how to share screen on teams (+5 points)
 - Discussion about ingredients classes and storing different icons
 - Decision about ingredient storage and how it produces ingredients to prevent backlog
 - Discussion about overarching counter/timer class 
@@ -19,7 +20,7 @@
 - Ethan fixed the repository! (+5 points)
 - Fixed weird file structure from Ethan's dodgy fix... twice...
 
-> End of meeting scores: 
-> Ethan: -5 points
-> Evelyn: 5 points
-> Joanna: 10 points
+# End of meeting scores: 
+- Ethan: -5 points
+- Evelyn: 5 points
+- Joanna: 15 points
