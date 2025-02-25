@@ -1,11 +1,11 @@
 # Task progress
 ## Evelyn
 - Made pixel icons for character
-- Added WASD controls and animations
+- Added WASD controls and animations (+5 points)
 ## Joanna
-- Wrote Ingredient classes (Cookable ingredients inherits from this)
+- Wrote Ingredient classes (Cookable ingredients inherits from this) (+10 points)
 - Handled different states: raw, chopped, cooked etc.
-- Icons!
+- Icons! 
 ## Ethan
 - Handled collisions for generic "player" (to be merged later with Evelyn's player class)
 
@@ -17,4 +17,9 @@
 - Discussion about overarching counter/timer class 
 - Wrote more to dos and assigned tasks for next time!
 - Ethan fixed the repository! (+5 points)
-- Fixed weird file structure from Ethan's dodgy fix...
+- Fixed weird file structure from Ethan's dodgy fix... twice...
+
+> End of meeting scores: 
+> Ethan: -5 points
+> Evelyn: 5 points
+> Joanna: 10 points
