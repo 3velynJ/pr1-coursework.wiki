@@ -17,3 +17,4 @@
 - Discussion about overarching counter/timer class 
 - Wrote more to dos and assigned tasks for next time!
 - Ethan fixed the repository! (+5 points)
+- Fixed weird file structure from Ethan's dodgy fix...
