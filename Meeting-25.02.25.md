@@ -24,3 +24,5 @@
 - Ethan: -5 points
 - Evelyn: 5 points
 - Joanna: 15 points
+
+![image](https://github.com/user-attachments/assets/166a773c-6e84-47f9-935b-b357c972c632)
