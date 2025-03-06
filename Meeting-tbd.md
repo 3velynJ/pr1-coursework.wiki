@@ -8,3 +8,4 @@ Notes from Evelyn:
   - Fridge/ingredient storage (overcooked style?)
   - Allocate part of screen to show current order 'ticket' (papa's pizzeria style)
   - Order class? have a few possible different ones and just a variable holding the one currently assigned? This has to interact with the service hatch and decide whether the order the player has made is correct
+  - Another class diagram??
